@@ -118,7 +118,7 @@ body{
   width:100%;
   min-height:90vh;
   display:flex;
-  background-image:url('images/dr1.png.jpeg');
+  background-image:url('images/hero-image.jpg');
   background-size:cover;
   background-position:left;
   align-items:center;
@@ -207,15 +207,15 @@ body{
     width:100%;
     max-width:1200px;
     margin:60px auto;
-    padding:0 20px;
 }
 
 /* APPOINTMENT CARDS */
 
-.appointment-container{
-    display:flex;
-    justify-content:center;
-    gap:15px;
+.welcome-section .appointment-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap:1px;
     margin-bottom:40px;
     flex-wrap:wrap;
 }
@@ -756,4 +756,5 @@ appointment{
   .specialties-grid{
     grid-template-columns:1fr;
   }
+}
 }
