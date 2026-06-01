@@ -13,7 +13,6 @@
 
   <!-- ================= HEADER ================= -->
   <header class="top-header">
-    <main>
 
     <!-- Logo -->
     <div class="logo">
@@ -290,12 +289,12 @@
 </section>
 <body>
 
-    <section class="appointment-section">jjjjj
+    <section class="appointment-section">
 
         <!-- Left Content -->
         <div class="appointment-text">
 
-            <h2>Book an Appointment</h2>
+            <h1>Book an Appointment</h1>
 
             <p>
                 Lorem ipsum dolor sit amet, consectetur adipisicing elit<br>
@@ -307,258 +306,65 @@
 
         <!-- Right Form -->
         <div class="appointment-form">
-    <form id="appointmentForm">
-      <div class="row">
-        <div>
-          <label for="name">Full Name</label>
-          <input type="text" id="name" placeholder="Name">
-          <type="text" autocomplete="full name"></type>
-        </div>
-        <div>
-          <label for="gender">Gender</label>
-          <select id="gender">
-            <option value="male">Male</option>
-            <option value="female">Female</option>
-          </select>
-        </div>
-      </div>
 
-      <div class="row">
-        <div>
-          <label for="email">Email Address</label>
-          <input type="email" id="email" placeholder="Email">
-          <type="email" autocomplete="off"></type>
-        </div>
-        <div>
-          <label for="phone">Phone Number</label>
-          <input type="tel" id="phone" placeholder="Phone">
-          <type="tel" autocomplete="off"></type>
-        </div>
-      </div>
+            <form id="appointmentForm">
+              <p id="successMessage" class="success-message"></p>
 
-      <div class="row">
-        <div>
-          <label for="date">Appointment Date</label>
-          <input type="date" id="date">
-        </div>
-        <div>
-          <label for="time">Preferred Time</label>
-          <input type="time" id="time">
-        </div>
-      </div>
+                <div class="row">
 
-      <div class="row">
-        <div>
-          <label for="doctor">Select Doctor</label>
-          <select id="doctor">
-            <option>Doctor 1</option>
-            <option>Doctor 2</option>
-          </select>
-        </div>
-        <div>
-          <label for="department">Department</label>
-          <select id="department">
-            <option>Cardiology</option>
-            <option>Neurology</option>
-          </select>
-        </div>
-      </div>
+                    <input type="text" placeholder="Name" required>
 
-      <label for="message">Message</label>
-      <textarea id="message" placeholder="Message"></textarea>
-      
-      <button type="submit">Submit</button>
-    </form>
-  </div>
-</section>
+                    <select required>
+                        <option value="">Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
 
-  <!-- DOCTORS SECTION -->
-  <section class="doctors">
+                </div>
 
-    <p class="small-title">TRUSTED CARE</p>
-    <h2>Our Doctors</h2>
+                <div class="row">
 
-    <div class="doctor-container">
+                    <input type="email" placeholder="Email" required>
 
-      <div class="doctor-card">
-        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500" alt="">
-        
-        <div class="doctor-info">
-          <h3>Doctor's Name</h3>
-          <h4>NEUROLOGY</h4>
+                    <input type="tel" placeholder="Phone" required>
 
-          <div class="socials">
-            <i class="fab fa-facebook"></i>
-            <i class="fab fa-twitter"></i>
-            <i class="fab fa-linkedin"></i>
-          </div>
+                </div>
+
+                <div class="row">
+
+                    <input type="date" required>
+
+                    <input type="time" required>
+
+                </div>
+
+                <div class="row">
+
+                    <select required>
+                        <option value="">Doctor</option>
+                        <option>Doctor 1</option>
+                        <option>Doctor 2</option>
+                    </select>
+
+                    <select required>
+                        <option value="">Department</option>
+                        <option>Cardiology</option>
+                        <option>Neurology</option>
+                    </select>
+
+                </div>
+
+                <textarea placeholder="Message"></textarea>
+
+                <button type="submit">SUBMIT</button>
+
+            </form>
+
         </div>
 
-        <button>View Profile</button>
-      </div>
-
-      <div class="doctor-card">
-        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=500" alt="">
-        
-        <div class="doctor-info">
-          <h3>Doctor's Name</h3>
-          <h4>NEUROLOGY</h4>
-
-          <div class="socials">
-            <i class="fab fa-facebook"></i>
-            <i class="fab fa-twitter"></i>
-            <i class="fab fa-linkedin"></i>
-          </div>
-        </div>
-
-        <button>View Profile</button>
-      </div>
-
-      <div class="doctor-card">
-        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500" alt="">
-        
-        <div class="doctor-info">
-          <h3>Doctor's Name</h3>
-          <h4>NEUROLOGY</h4>
-
-          <div class="socials">
-            <i class="fab fa-facebook"></i>
-            <i class="fab fa-twitter"></i>
-            <i class="fab fa-linkedin"></i>
-          </div>
-        </div>
-
-        <button>View Profile</button>
-      </div>
-
-    </div>
-
-    <div class="dots">
-      <span class="dot active"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-    </div>
-
-  </section>
-
-
-  <!-- NEWS SECTION -->
-  <section class="news">
-
-    <p class="small-title">BETTER INFORMATION, BETTER HEALTH</p>
-    <h2>News</h2>
-
-    <div class="news-container">
-
-      <div class="news-card">
-        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=500" alt="">
-
-        <div class="news-content">
-          <small>Monday 05, September 2021 | By Author</small>
-          <h3>This Article Title goes Here, but not too long.</h3>
-
-          <div class="news-icons">
-            <span><i class="fa fa-eye"></i> 68</span>
-            <span><i class="fa fa-heart"></i> 86</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="news-card">
-        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=500" alt="">
-
-        <div class="news-content">
-          <small>Monday 05, September 2021 | By Author</small>
-          <h3>This Article Title goes Here, but not too long.</h3>
-
-          <div class="news-icons">
-            <span><i class="fa fa-eye"></i> 68</span>
-            <span><i class="fa fa-heart"></i> 86</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="news-card">
-        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=500" alt="">
-
-        <div class="news-content">
-          <small>Monday 05, September 2021 | By Author</small>
-          <h3>This Article Title goes Here, but not too long.</h3>
-
-          <div class="news-icons">
-            <span><i class="fa fa-eye"></i> 68</span>
-            <span><i class="fa fa-heart"></i> 86</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="news-card">
-        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=500" alt="">
-
-        <div class="news-content">
-          <small>Monday 05, September 2021 | By Author</small>
-          <h3>This Article Title goes Here, but not too long.</h3>
-
-          <div class="news-icons">
-            <span><i class="fa fa-eye"></i> 68</span>
-            <span><i class="fa fa-heart"></i> 86</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="dots">
-      <span class="dot active"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-    </div>
-
-  </section>
-
-
-  <!-- CONTACT SECTION -->
-  <section class="contact">
-
-    <p class="small-title">GET IN TOUCH</p>
-    <h2>Contact</h2>
-
-    <div class="contact-container">
-
-      <div class="contact-box">
-        <i class="fa fa-phone"></i>
-        <h3>EMERGENCY</h3>
-        <p>(237) 681-812-255</p>
-        <p>(237) 666-331-894</p>
-      </div>
-
-      <div class="contact-box active-box">
-        <i class="fa fa-location-dot"></i>
-        <h3>LOCATION</h3>
-        <p>0123 Some place</p>
-        <p>9876 Some country</p>
-      </div>
-
-      <div class="contact-box">
-        <i class="fa fa-envelope"></i>
-        <h3>EMAIL</h3>
-        <p>info@hospital.com</p>
-        <p>support@hospital.com</p>
-      </div>
-
-      <div class="contact-box">
-        <i class="fa fa-clock"></i>
-        <h3>WORKING HOURS</h3>
-        <p>Mon-Sat 09:00-20:00</p>
-        <p>Sunday Emergency only</p>
-      </div>
-
-    </div>
-
-  </section>
+    </section>
 
    <script src="about.js"></script>
-  </main>
 </body>
 </html>
   

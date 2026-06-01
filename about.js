@@ -1,17 +1,3 @@
-// script.js
-
-// ================= PSEUDOCODE =================
-
-/*
-1. Select the appointment button
-2. When user clicks the button:
-    - Show alert message
-3. Select all navigation links
-4. When user clicks a link:
-    - Prevent page refresh
-    - Show which menu was clicked
-*/
-
 // Appointment Button
 const appointmentBtn = document.querySelector(".appointment-btn");
 
@@ -57,38 +43,3 @@ form.addEventListener("submit", function(e){
     }
 
 });
-// DOT ACTIVE EFFECT
-
-const dots = document.querySelectorAll(".dot");
-
-dots.forEach(dot => {
-    dot.addEventListener("click", () => {
-
-        dots.forEach(d => {
-            d.classList.remove("active");
-        });
-
-        dot.classList.add("active");
-    });
-});
-
-
-// SIMPLE AUTO ANIMATION
-
-let current = 0;
-
-setInterval(() => {
-
-    dots.forEach(dot => {
-        dot.classList.remove("active");
-    });
-
-    current++;
-
-    if(current >= dots.length){
-        current = 0;
-    }
-
-    dots[current].classList.add("active");
-
-}, 3000);
