@@ -144,7 +144,7 @@
     <div class="doctor-image">
 
         <img src="images/doctor img.jpeg" alt="Doctors">
-
+    </div>
         <section class="services">
 
     <!-- Heading -->
@@ -285,84 +285,243 @@
 
   </div>
 </section>
+<section class="appointment">
+    <div class="appointment-text">
+      <h2>Book an Appointment</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Quisque placerat volutpat tortor vitae varius.
+      </p>
     </div>
-</section>
-<body>
 
-    <section class="appointment-section">
+    <form class="appointment-form" id="appointmentForm">
+      <div class="form-row">
+        <input type="text" placeholder="Name" required />
+        <select required aria-label="Gender">
+          <option value="">Gender</option>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+      </div>
 
-        <!-- Left Content -->
-        <div class="appointment-text">
+      <div class="form-row">
+        <input type="email" placeholder="Email" required />
+        <input type="tel" placeholder="Phone" maxlength="11" required />
+      </div>
 
-            <h1>Book an Appointment</h1>
+      <div class="form-row">
+        <input type="date" placeholder="Date" title="Date" required/>
+        <input type="time" placeholder="time" title="time" required/>
+      </div>
 
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit<br>
-                Optio dolore suscipit ratione veniam animi<br>
-                Consequuntur facilis atque mollitia.
-            </p>
+      <div class="form-row">
+        <select required aria-label="Doctor">
+          <option value="">Doctor</option>
+          <option>Dr. James</option>
+          <option>Dr. Sarah</option>
+        </select>
+        <select required aria-label="Department">
+          <option value="">Department</option>
+          <option>Neurology</option>
+          <option>Cardiology</option>
+        </select>
+      </div>
 
+      <textarea placeholder="Message"></textarea>
+      <button type="submit">Submit</button>
+      <p id="successMessage"></p>
+    </form>
+  </section>
+
+  <section class="doctors">
+    <p class="section-label">Trusted Care</p>
+    <h2>Our Doctors</h2>
+
+    <div class="doctor-grid">
+      <div class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=500&q=80" alt="Doctor" />
+        <div class="doctor-info">
+          <p>Doctor's Name</p>
+          <h3>Neurology</h3>
+          <div class="socials">
+            <span>f</span><span>x</span><span>in</span>
+          </div>
         </div>
+        <button>View Profile</button>
+      </div>
 
-        <!-- Right Form -->
-        <div class="appointment-form">
-
-            <form id="appointmentForm">
-              <p id="successMessage" class="success-message"></p>
-
-                <div class="row">
-
-                    <input type="text" placeholder="Name" required>
-
-                    <select required title="Gender">
-                        <option value="">Gender</option>
-                        <option>Male</option>
-                        <option>Female</option>
-                    </select>
-
-                </div>
-
-                <div class="row">
-
-                    <input type="email" placeholder="Email" required>
-
-                    <input type="tel" placeholder="Phone" required>
-
-                </div>
-
-                <div class="row">
-
-                    <input type="date" required title="Appointment Date">
-
-                    <input type="time" required title="Appointment Time">
-
-                </div>
-
-                <div class="row">
-
-                    <select required title="Doctor">
-                        <option value="">Doctor</option>
-                        <option>Doctor 1</option>
-                        <option>Doctor 2</option>
-                    </select>
-
-                    <select required title="Department">
-                        <option value="">Department</option>
-                        <option>Cardiology</option>
-                        <option>Neurology</option>
-                    </select>
-
-                </div>
-
-                <textarea placeholder="Message"></textarea>
-
-                <button type="submit">SUBMIT</button>
-
-            </form>
-
+      <div class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=500&q=80" alt="Doctor" />
+        <div class="doctor-info">
+          <p>Doctor's Name</p>
+          <h3>Neurology</h3>
+          <div class="socials">
+            <span>f</span><span>x</span><span>in</span>
+          </div>
         </div>
+        <button>View Profile</button>
+      </div>
+
+      <div class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=80" alt="Doctor" />
+        <div class="doctor-info">
+          <p>Doctor's Name</p>
+          <h3>Neurology</h3>
+          <div class="socials">
+            <span>f</span><span>x</span><span>in</span>
+          </div>
+        </div>
+        <button>View Profile</button>
+      </div>
+    </div>
+
+    <div class="dots">
+      <span></span><span class="active"></span><span></span>
+    </div>
+  </section>
+
+  <section class="news">
+    <p class="section-label">Better Information, Better Health</p>
+    <h2>News</h2>
+
+    <div class="news-grid">
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=400&q=80" alt="Medical news" />
+        <div>
+          <small>Monday 05, September 2026 | By Author</small>
+          <h3>This Article's Title Goes Here, But Not Too Long.</h3>
+          <p>👁 68 &nbsp; ♡ 86</p>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=400&q=80" alt="Medical news" />
+        <div>
+          <small>Monday 05, September 2026 | By Author</small>
+          <h3>This Article's Title Goes Here, But Not Too Long.</h3>
+          <p>👁 68 &nbsp; ♡ 86</p>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=400&q=80" alt="Medical news" />
+        <div>
+          <small>Monday 05, September 2026 | By Author</small>
+          <h3>This Article's Title Goes Here, But Not Too Long.</h3>
+          <p>👁 68 &nbsp; ♡ 86</p>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=400&q=80" alt="Medical news" />
+        <div>
+          <small>Monday 05, September 2026 | By Author</small>
+          <h3>This Article's Title Goes Here, But Not Too Long.</h3>
+          <p>👁 68 &nbsp; ♡ 86</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="dots">
+      <span></span><span class="active"></span><span></span>
+    </div>
+  </section>
+
+  <section class="contact">
+    <p class="section-label">Get In Touch</p>
+    <h2>Contact</h2>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span class="icon">☎</span>
+        <h3>Emergency</h3>
+        <p>(237) 681-812-255</p>
+        <p>(237) 666-331-894</p>
+      </div>
+
+      <div class="contact-card active-card">
+        <span class="icon">⌖</span>
+        <h3>Location</h3>
+        <p>0123 Some Place</p>
+        <p>9876 Some Country</p>
+      </div>
+
+      <div class="contact-card">
+        <span class="icon">✉</span>
+        <h3>Email</h3>
+        <p>info@healthcare.com</p>
+        <p>contact@healthcare.com</p>
+      </div>
+
+      <div class="contact-card">
+        <span class="icon">◷</span>
+        <h3>Working Hours</h3>
+        <p>Mon-Sat 09:00-20:00</p>
+        <p>Sunday Emergency Only</p>
+      </div>
 
     </section>
+
+    <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <h2>MEDICAL</h2>
+        <p>Leading the Way in Medical Excellence, Trusted Care.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Important Links</h3>
+        <a href="#">Appointment</a>
+        <a href="#">Doctors</a>
+        <a href="#">Services</a>
+        <a href="#">About Us</a>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Call: (237) 681-812-255</p>
+        <p>Email: fildineesoe@gmail.com</p>
+        <p>Address: 0123 Some place</p>
+        <p>Some country</p>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Newsletter</h3>
+
+        <form class="newsletter-form" id="newsletterForm">
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Enter your email address"
+            required
+          />
+          <button type="submit" title="Subscribe to newsletter">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+
+        <p class="newsletter-message" id="newsletterMessage"></p>
+      </div>
+
+    </div>
+
+    <div class="footer-line"></div>
+
+    <div class="footer-bottom">
+      <p>© 2021 Hospital’s name All Rights Reserved by PNTEC-LTD</p>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+  </div>
+</footer>
 
    <script src="about.js"></script>
 </body>
