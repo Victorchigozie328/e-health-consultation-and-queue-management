@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CarePulse Registration</title>
+
+    <link rel="stylesheet" href="personal.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Welcome 👋</h1>
+
+    <p>
+        Let us know more about yourself
+    </p>
+
+    <form id="registrationForm">
+
+        <!-- ========================= -->
+        <!-- PERSONAL INFORMATION -->
+        <!-- ========================= -->
+
+        <h2>Personal Information</h2>
+
+        <input
+            type="text"
+            id="fullname"
+            placeholder="Full Name"
+        >
+
+        <div class="row">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+            >
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Phone Number"
+            >
+
+        </div>
+
+        <div class="row">
+
+            <input
+                type="date"
+                id="dob"
+            >
+
+            <select id="gender">
+
+                <option value="">
+                    Select Gender
+                </option>
+
+                <option value="Male">
+                    Male
+                </option>
+
+                <option value="Female">
+                    Female
+                </option>
+
+                <option value="Other">
+                    Other
+                </option>
+
+            </select>
+
+        </div>
+
+        <input
+            type="text"
+            id="address"
+            placeholder="Address"
+        >
+
+        <input
+            type="text"
+            id="occupation"
+            placeholder="Occupation"
+        >
+
+        <div class="row">
+
+            <input
+                type="text"
+                id="emergencyName"
+                placeholder="Emergency Contact Name"
+            >
+
+            <input
+                type="tel"
+                id="emergencyPhone"
+                placeholder="Emergency Phone Number"
+            >
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- MEDICAL INFORMATION -->
+        <!-- ========================= -->
+
+        <h2>Medical Information</h2>
+
+        <select id="physician">
+
+            <option value="">
+                Primary Care Physician
+            </option>
+
+            <option value="Dr. Adam Smith">
+                Dr. Adam Smith
+            </option>
+
+            <option value="Dr. John Doe">
+                Dr. John Doe
+            </option>
+
+        </select>
+
+        <div class="row">
+
+            <input
+                type="text"
+                id="insurance"
+                placeholder="Insurance Provider"
+            >
+
+            <input
+                type="text"
+                id="policyNumber"
+                placeholder="Insurance Policy Number"
+            >
+
+        </div>
+
+        <div class="row">
+
+            <textarea
+                id="allergies"
+                placeholder="Allergies"
+            ></textarea>
+
+            <textarea
+                id="medications"
+                placeholder="Current Medications"
+            ></textarea>
+
+        </div>
+
+        <div class="row">
+
+            <textarea
+                id="familyHistory"
+                placeholder="Family Medical History"
+            ></textarea>
+
+            <textarea
+                id="pastHistory"
+                placeholder="Past Medical History"
+            ></textarea>
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- IDENTIFICATION -->
+        <!-- ========================= -->
+
+        <div class="section">
+
+            <h2>
+                Identification and Verification
+            </h2>
+
+            <label for="idType">
+                Identification Type
+            </label>
+
+            <select id="idType">
+
+                <option value="">
+                    Select Identification Type
+                </option>
+
+                <option value="birth_certificate">
+                    Birth Certificate
+                </option>
+
+                <option value="national_id">
+                    National ID
+                </option>
+
+                <option value="passport">
+                    Passport
+                </option>
+
+                <option value="drivers_license">
+                    Driver's License
+                </option>
+
+            </select>
+
+            <div id="idNumberContainer">
+
+                <label for="idNumber">
+                    Identification Number
+                </label>
+
+                <input
+                    type="text"
+                    id="idNumber"
+                    placeholder="Enter Identification Number"
+                >
+
+            </div>
+
+            <label for="documentUpload">
+                Upload Identification Document
+            </label>
+
+            <input
+                type="file"
+                id="documentUpload"
+            >
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- CONSENT -->
+        <!-- ========================= -->
+
+        <h2>Consent and Privacy</h2>
+
+        <div class="checkbox-group">
+
+            <input
+                type="checkbox"
+                id="consent1"
+            >
+
+            <label for="consent1">
+                I consent to receive treatment.
+            </label>
+
+        </div>
+
+        <div class="checkbox-group">
+
+            <input
+                type="checkbox"
+                id="consent2"
+            >
+
+            <label for="consent2">
+                I consent to disclosure of health information.
+            </label>
+
+        </div>
+
+        <div class="checkbox-group">
+
+            <input
+                type="checkbox"
+                id="consent3"
+            >
+
+            <label for="consent3">
+                I agree to the Privacy Policy.
+            </label>
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- SUBMIT BUTTON -->
+        <!-- ========================= -->
+
+        <button type="submit">
+            Submit and Continue
+        </button>
+
+    </form>
+
+</div>
+
+<script src="personal.js"></script>
+
+</body>
+</html>

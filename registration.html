@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePulse</title>
+  <link rel="stylesheet" href="registration.css">
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="main-container">
+
+  <!-- LEFT PANEL -->
+  <div class="left-panel">
+    <div class="logo">
+      <div class="logo-icon">
+        <i class="fa-solid fa-heart-pulse"></i>
+      </div>
+      <span>CarePulse</span>
+    </div>
+
+    <div class="content">
+      <h1>Hi there, ....</h1>
+      <p>Get Started with Appointments.</p>
+
+      <form id="signupForm">
+
+        <label>Full name</label>
+        <div class="input-box">
+          <i class="fa-regular fa-user"></i>
+          <input type="text" placeholder="Adrian Hajdin" required>
+        </div>
+
+        <label>Email address</label>
+        <div class="input-box active">
+          <i class="fa-regular fa-envelope"></i>
+          <input type="email" placeholder="adrian@jsmastery.pro" required>
+        </div>
+
+        <label>Phone number</label>
+        <div class="input-box">
+          <i class="fa-solid fa-phone"></i>
+          <input type="tel" placeholder="+00 0342 0453 34" required>
+        </div>
+
+        <label>Password</label>
+        <div class="input-box">
+          <i class="fa-regular fa-lock"></i>
+          <input type="password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit">Get Started</button>
+
+        <div class="login-link">
+    <p>Already have an account?
+        <a href="login.html">Login</a>
+    </p>
+</div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right-panel">
+    <img src="images/reg.PNG" alt="Doctor">
+  </div>
+
+</div>
+
+<script src="registration.js"></script>
+</body>
+</html>
