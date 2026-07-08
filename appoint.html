@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePulse Appointment</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="appoint.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Logo -->
+
+    <div class="logo">
+
+        <div class="logo-box">
+            <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+
+        <span>CarePulse</span>
+
+    </div>
+
+    <!-- Heading -->
+
+    <div class="header">
+
+        <h1>Hey there 👋</h1>
+
+        <p>Request a new appointment in 10 seconds.</p>
+
+    </div>
+
+    <!-- Form -->
+
+    <form id="appointmentForm">
+
+        <!-- Doctor -->
+
+        <div class="field-group">
+
+            <label>Select Doctor</label>
+
+            <div class="doctor-select" id="doctorSelect">
+
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+                <div class="doctor-tag">
+
+                    <img
+                        id="doctorAvatar"
+                        src="https://i.pravatar.cc/50?img=12"
+                        alt="Doctor">
+
+                    <span id="doctorName">
+                        Dr. Adam Smith
+                    </span>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-down chevron-icon"></i>
+
+                <div
+                    class="doctor-dropdown"
+                    id="doctorDropdown">
+
+                    <div
+                        class="doctor-option"
+                        data-name="Dr. Adam Smith"
+                        data-avatar="https://i.pravatar.cc/50?img=12">
+
+                        <img
+                            src="https://i.pravatar.cc/50?img=12">
+
+                        <span>Dr. Adam Smith</span>
+
+                    </div>
+
+                    <div
+                        class="doctor-option"
+                        data-name="Dr. Maria Lopez"
+                        data-avatar="https://i.pravatar.cc/50?img=32">
+
+                        <img
+                            src="https://i.pravatar.cc/50?img=32">
+
+                        <span>Dr. Maria Lopez</span>
+
+                    </div>
+
+                    <div
+                        class="doctor-option"
+                        data-name="Dr. James Lee"
+                        data-avatar="https://i.pravatar.cc/50?img=15">
+
+                        <img
+                            src="https://i.pravatar.cc/50?img=15">
+
+                        <span>Dr. James Lee</span>
+
+                    </div>
+
+                    <div
+                        class="doctor-option"
+                        data-name="Dr. Sarah Johnson"
+                        data-avatar="https://i.pravatar.cc/50?img=47">
+
+                        <img
+                            src="https://i.pravatar.cc/50?img=47">
+
+                        <span>Dr. Sarah Johnson</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Reason -->
+
+        <div class="row">
+
+            <div class="input-group">
+
+                <label>Reason for Appointment</label>
+
+                <textarea
+                    id="reason"
+                    placeholder="Example: Annual monthly check-up"></textarea>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Additional Notes</label>
+
+                <textarea
+                    id="notes"
+                    placeholder="Example: Prefer afternoon appointments"></textarea>
+
+            </div>
+
+        </div>
+
+        <!-- Date -->
+
+        <label>Expected Appointment Date</label>
+
+        <div class="date-input">
+
+            <i class="fa-regular fa-calendar"></i>
+
+            <input
+                type="date"
+                id="appointmentDate">
+
+        </div>
+
+        <!-- Submit -->
+
+        <button type="submit">
+
+            Submit and Continue
+
+        </button>
+
+    </form>
+
+</div>
+
+<script src="appoint.js"></script>
+
+</body>
+</html>

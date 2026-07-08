@@ -1,0 +1,286 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#070d14;
+    color:#ffffff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    width:100%;
+    max-width:950px;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:60px;
+}
+
+.logo-box{
+    width:45px;
+    height:45px;
+    border-radius:12px;
+    background:linear-gradient(135deg,#3dd9c5,#2563eb);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+}
+
+.logo span{
+    font-size:28px;
+    font-weight:600;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header h1{
+    font-size:58px;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#9ca3af;
+    margin-bottom:45px;
+    font-size:18px;
+}
+
+/* ===========================
+   LABELS
+=========================== */
+
+label{
+    display:block;
+    margin-bottom:10px;
+    color:#d1d5db;
+    font-size:15px;
+}
+
+/* ===========================
+   DOCTOR SELECT
+=========================== */
+
+.field-group{
+    margin-bottom:30px;
+}
+
+.doctor-select{
+    position:relative;
+    display:flex;
+    align-items:center;
+    height:65px;
+    background:#111827;
+    border:1px solid #2d3748;
+    border-radius:15px;
+    padding:0 18px;
+    cursor:pointer;
+}
+
+.search-icon{
+    color:#9ca3af;
+    margin-right:15px;
+}
+
+.doctor-tag{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    flex:1;
+}
+
+.doctor-tag img{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.chevron-icon{
+    transition:.3s;
+}
+
+.doctor-select.open .chevron-icon{
+    transform:rotate(180deg);
+}
+
+/* ===========================
+   DROPDOWN
+=========================== */
+
+.doctor-dropdown{
+    position:absolute;
+    left:0;
+    top:72px;
+    width:100%;
+    background:#111827;
+    border:1px solid #2d3748;
+    border-radius:14px;
+    display:none;
+    overflow:hidden;
+    z-index:1000;
+}
+
+.doctor-dropdown.show{
+    display:block;
+}
+
+.doctor-option{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:15px 18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.doctor-option:hover{
+    background:#1f2937;
+}
+
+.doctor-option img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+
+/* ===========================
+   ROW
+=========================== */
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    margin-bottom:30px;
+}
+
+/* ===========================
+   INPUT GROUP
+=========================== */
+
+.input-group textarea{
+    width:100%;
+    height:140px;
+    background:#111827;
+    border:1px solid #2d3748;
+    border-radius:15px;
+    padding:18px;
+    color:#fff;
+    resize:none;
+    outline:none;
+    font-size:15px;
+}
+
+.input-group textarea:focus{
+    border-color:#2dd4bf;
+}
+
+/* ===========================
+   DATE
+=========================== */
+
+.date-input{
+    display:flex;
+    align-items:center;
+    height:65px;
+    background:#111827;
+    border:1px solid #2d3748;
+    border-radius:15px;
+    padding:0 18px;
+    margin-top:10px;
+}
+
+.date-input i{
+    color:#9ca3af;
+    margin-right:15px;
+}
+
+.date-input input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:white;
+    font-size:15px;
+}
+
+/* ===========================
+   PLACEHOLDER
+=========================== */
+
+textarea::placeholder,
+input::placeholder{
+    color:#6b7280;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+    width:100%;
+    height:60px;
+    margin-top:35px;
+    border:none;
+    border-radius:15px;
+    background:#2dd4bf;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#20b9a6;
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .header h1{
+        font-size:40px;
+    }
+
+    .header p{
+        font-size:16px;
+    }
+
+    .row{
+        grid-template-columns:1fr;
+    }
+
+    .container{
+        width:100%;
+    }
+
+}
