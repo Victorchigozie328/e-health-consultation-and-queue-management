@@ -342,7 +342,8 @@ if (fileInput) {
                 this.value = "";
 
                 return;
-            }
+            }           
+        }
+    );
 
-            
 }
