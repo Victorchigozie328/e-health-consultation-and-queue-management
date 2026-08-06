@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Doctor Control | CarePulse</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="doctor-control.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         NAVIGATION BAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+
+                <i class="fa-solid fa-heart-pulse"></i>
+
+            </div>
+
+            <span>CarePulse</span>
+
+        </div>
+
+        <div class="doctor-info">
+
+            <i class="fa-solid fa-user-doctor"></i>
+
+            <span>Doctor Dashboard</span>
+
+        </div>
+
+    </header>
+
+    <!-- ==========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main class="container">
+
+        <div class="doctor-card">
+
+            <!-- Left Panel -->
+
+            <section class="current-panel">
+
+                <h2>
+
+                    <i class="fa-solid fa-stethoscope"></i>
+
+                    Currently Serving
+
+                </h2>
+
+                <div class="ticket-card">
+
+                    <p class="label">
+
+                        Current Ticket
+
+                    </p>
+
+                    <h1 id="current-patient-ticket">
+
+                        NONE
+
+                    </h1>
+
+                    <span
+                        id="current-patient-status"
+                        class="status-badge">
+
+                        Queue is Idle
+
+                    </span>
+
+                </div>
+
+                <div class="action-buttons">
+
+                    <button
+                        id="call-next-btn"
+                        class="btn-primary">
+
+                        <i class="fa-solid fa-bullhorn"></i>
+
+                        Call Next Patient
+
+                    </button>
+
+                    <button
+                        id="complete-btn"
+                        class="btn-secondary"
+                        disabled>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Consultation Completed
+
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Right Panel -->
+
+            <section class="queue-panel">
+
+                <h2>
+
+                    <i class="fa-solid fa-users"></i>
+
+                    Waiting Queue
+
+                </h2>
+
+                <p class="subtitle">
+
+                    Patients waiting for consultation
+
+                </p>
+
+                <ul id="waiting-queue-list">
+
+                    <li>Loading queue...</li>
+
+                </ul>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Firebase Logic -->
+
+    <script type="module"
+            src="doctor-control.js">
+    </script>
+
+</body>
+
+</html>

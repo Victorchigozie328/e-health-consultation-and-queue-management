@@ -16,7 +16,7 @@
   <!-- LEFT PANEL -->
   <div class="left-panel">
     <div class="logo">
-      <div class="logo-icon">
+  <div class="logo-icon">
         <i class="fa-solid fa-heart-pulse"></i>
       </div>
       <span>CarePulse</span>
@@ -31,25 +31,41 @@
         <label>Full name</label>
         <div class="input-box">
           <i class="fa-regular fa-user"></i>
-          <input type="text" placeholder="Adrian Hajdin" required>
+          <input
+       type="text"
+       id="fullName"
+      placeholder="Adrian Hajdin"
+      required>
         </div>
 
         <label>Email address</label>
         <div class="input-box active">
           <i class="fa-regular fa-envelope"></i>
-          <input type="email" placeholder="adrian@jsmastery.pro" required>
+          <input
+       type="email"
+       id="email"
+       placeholder="adrian@jsmastery.pro"
+       required>
         </div>
 
-        <label>Phone number</label>
+      <label>Phone number</label>
         <div class="input-box">
           <i class="fa-solid fa-phone"></i>
-          <input type="tel" placeholder="+00 0342 0453 34" required>
+          <input
+       type="tel"
+       id="phone"
+       placeholder="+00 0342 0453 34"
+       required>
         </div>
 
         <label>Password</label>
         <div class="input-box">
           <i class="fa-regular fa-lock"></i>
-          <input type="password" placeholder="••••••••" required>
+          <input
+      type="password"
+      id="password"
+      placeholder="••••••••"
+      required>
         </div>
 
         <button type="submit">Get Started</button>
@@ -70,7 +86,6 @@
   </div>
 
 </div>
-
-<script src="registration.js"></script>
+<script type="module" src="registration.js"></script>
 </body>
 </html>

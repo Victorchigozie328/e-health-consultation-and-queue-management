@@ -174,7 +174,13 @@ button:hover {
   height: 100%;
   object-fit: cover;
 }
-
+.error-message{
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
 /* RESPONSIVE */
 @media(max-width: 1000px) {
   .main-container {

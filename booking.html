@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | E-Health System</title>
+
+    <!-- Font Awesome for Icons -->
+     <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="booking.css">
+
+  <!-- Calendly Popup Widget CSS -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-light">
+
+  <!-- Simple Header -->
+  <header class="navbar">
+    <div class="logo">
+        <div class="logo-icon">
+            <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <span>CarePulse</span>
+    </div>
+
+    <div class="user-info">
+      <span id="patient-name-display">Patient Name</span>
+    </div>
+  </header>
+
+  <!-- Main Booking Container -->
+  <main class="container">
+    <div class="booking-card">
+
+      <!-- Header Content -->
+      <div class="card-header">
+        <h1>Schedule Your Consultation</h1>
+        <p>Book a slot with our specialist. Your digital queue token will be generated instantly after confirmation.</p>
+      </div>
+       <!-- Doctor Selection -->
+
+            <div class="form-group">
+
+                <label for="doctor">
+
+                    Select Doctor
+
+                </label>
+
+                <select id="doctor" aria-label="Select Doctor">
+
+                    <option value="">Choose Doctor</option>
+
+                    <option value="Dr. John">Dr. John (General Physician)</option>
+
+                    <option value="Dr. Sarah">Dr. Sarah (Cardiologist)</option>
+
+                    <option value="Dr. James">Dr. James (Dentist)</option>
+
+                    <option value="Dr. Grace">Dr. Grace (Pediatrician)</option>
+
+                </select>
+
+            </div>
+
+
+      <!-- Step Instructions -->
+      <div class="booking-instructions">
+        <div class="instruction-step">
+          <span class="step-num">1</span>
+          <p>Click <strong>Book Appointment</strong> to launch the calendar.</p>
+        </div>
+        <div class="instruction-step">
+          <span class="step-num">2</span>
+          <p>Pick a date and convenient time slot.</p>
+        </div>
+        <div class="instruction-step">
+          <span class="step-num">3</span>
+          <p>You'll be automatically redirected to your live queue tracker.</p>
+        </div>
+      </div>
+
+      <div class="card-actions">
+
+<p id="errorMessage" style="color:red;"></p>
+
+<button id="bookAppointmentBtn" class="book-btn">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+Book Appointment Now
+
+</button>
+
+</div>
+    </div>
+  </main>
+
+  <!-- Calendly Popup Widget JS -->
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+  
+  <!-- Logic Handler (Firebase + Calendly Listener) -->
+  <script type="module" src="booking.js"></script>
+
+</body>
+</html>

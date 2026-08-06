@@ -25,6 +25,16 @@ body{
   color:#173f8a;
   font-size:32px;
   font-weight:bold;
+  text-align:center;
+}
+.logo-icon {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, #4fd1c5, #3b82f6);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* Header Info */

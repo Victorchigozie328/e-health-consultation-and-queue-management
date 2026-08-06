@@ -1,0 +1,193 @@
+/* ===============================
+   Google Font
+================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ===============================
+   Reset
+================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===============================
+   Body
+================================== */
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:#121212;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+}
+
+/* ===============================
+   Queue Card
+================================== */
+
+.queue-card{
+
+    width:100%;
+
+    max-width:500px;
+
+    background:#1e1e22;
+
+    border:1px solid #2d2d35;
+
+    border-radius:18px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+
+}
+
+/* ===============================
+   Heading
+================================== */
+
+.queue-card h2{
+
+    font-size:28px;
+
+    margin-bottom:30px;
+
+}
+
+/* ===============================
+   Ticket Box
+================================== */
+
+.ticket-box{
+
+    background:#18181c;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+}
+
+.ticket-box .label{
+
+    display:block;
+
+    color:#9ca3af;
+
+    font-size:15px;
+
+    margin-bottom:12px;
+
+}
+
+#ticket-number{
+
+    font-size:55px;
+
+    color:#3b82f6;
+
+    letter-spacing:3px;
+
+}
+
+/* ===============================
+   Status Box
+================================== */
+
+.status-box{
+
+    margin-bottom:25px;
+
+}
+
+.status-box .label{
+
+    display:block;
+
+    color:#9ca3af;
+
+    margin-bottom:10px;
+
+}
+
+.badge{
+
+    display:inline-block;
+
+    padding:10px 25px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    font-size:15px;
+
+    background:#f59e0b;
+
+    color:#fff;
+
+}
+
+/* ===============================
+   Message
+================================== */
+
+#queue-message{
+
+    margin-top:20px;
+
+    color:#d1d5db;
+
+    font-size:16px;
+
+    line-height:1.6;
+
+}
+
+/* ===============================
+   Responsive
+================================== */
+
+@media(max-width:600px){
+
+    .queue-card{
+
+        width:90%;
+
+        padding:25px;
+
+    }
+
+    #ticket-number{
+
+        font-size:42px;
+
+    }
+
+    .queue-card h2{
+
+        font-size:24px;
+
+    }
+
+}

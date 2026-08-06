@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Queue Tracker | CarePulse</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="queue-tracker.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         NAVIGATION BAR
+    =========================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-heart-pulse"></i>
+
+            <span>CarePulse</span>
+
+        </div>
+
+        <div class="nav-user">
+
+            <span>
+
+                Live Queue Tracker
+
+            </span>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ==========================
+         MAIN CONTENT
+    =========================== -->
+
+    <main class="container">
+
+        <div class="queue-card">
+
+            <h2>
+
+                Your Active Queue Status
+
+            </h2>
+
+            <p class="subtitle">
+
+                Please remain on this page while waiting.
+                Your queue status updates automatically.
+
+            </p>
+
+
+            <!-- Ticket Number -->
+
+            <div class="ticket-box">
+
+                <span class="label">
+
+                    Ticket Number
+
+                </span>
+
+                <h1 id="ticket-number">
+
+                    Loading...
+
+                </h1>
+
+            </div>
+
+
+            <!-- Queue Status -->
+
+            <div class="status-box">
+
+                <span class="label">
+
+                    Current Status
+
+                </span>
+
+                <span
+                    id="ticket-status"
+                    class="badge">
+
+                    CONNECTING...
+
+                </span>
+
+            </div>
+
+
+            <!-- Message -->
+
+            <div class="message-box">
+
+                <p id="queue-message">
+
+                    Connecting to the hospital queue...
+
+                </p>
+
+            </div>
+
+
+            <!-- Refresh Button -->
+
+            <button
+                onclick="location.reload()"
+                class="refresh-btn">
+
+                <i class="fa-solid fa-rotate-right"></i>
+
+                Refresh
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- Queue Logic -->
+
+    <script type="module"
+            src="queue-tracker.js">
+    </script>
+
+</body>
+
+</html>
+
