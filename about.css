@@ -985,7 +985,7 @@ section h2 {
 
   .hero{
     flex-direction:column;
-    min-height:auto;
+    min-height:0;
     padding:80px 20px;
     text-align:center;
     justify-content:center;
